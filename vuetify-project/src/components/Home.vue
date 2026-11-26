@@ -64,9 +64,9 @@ const cvUrl = `${import.meta.env.BASE_URL}CV.pdf`
                     </div>
                     <div class="work-copy">
                         <p class="card-kicker">GAMES · GAME JAMS</p>
-                        <h3>Small games made with others for Jame Jams</h3>
+                        <h3>Small games made for Game Jams</h3>
                         <p>
-                            Horror, speedrun puzzles, action... There are the games I made for Game Jams and some
+                            The many games I made for Game Jams with othersand some
                             personnal projects and
                             prototypes.
                         </p>
