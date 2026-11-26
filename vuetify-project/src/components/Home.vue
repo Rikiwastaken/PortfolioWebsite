@@ -64,10 +64,11 @@ const cvUrl = `${import.meta.env.BASE_URL}CV.pdf`
                     </div>
                     <div class="work-copy">
                         <p class="card-kicker">GAMES · GAME JAMS</p>
-                        <h3>Small games, big ideas.</h3>
+                        <h3>Small games made with others for Jame Jams</h3>
                         <p>
-                            Horror, speedrun puzzles, action and experiments. I’ve made a bunch of games for jams and
-                            personal projects, often wearing several hats from code to level design.
+                            Horror, speedrun puzzles, action... There are the games I made for Game Jams and some
+                            personnal projects and
+                            prototypes.
                         </p>
                     </div>
                     <span class="row-link">Browse the games <v-icon icon="mdi-arrow-up-right" size="17" /></span>
@@ -79,7 +80,7 @@ const cvUrl = `${import.meta.env.BASE_URL}CV.pdf`
                     </div>
                     <div class="work-copy">
                         <p class="card-kicker">RESEARCH · VIRTUAL REALITY</p>
-                        <h3>Building for presence.</h3>
+                        <h3>Research projects made during internships</h3>
                         <p>
                             Research projects include PTVR, a tool for turning testimony into navigable VR scenes,
                             and VRSketcher2, a collaborative sketching study.
@@ -90,7 +91,7 @@ const cvUrl = `${import.meta.env.BASE_URL}CV.pdf`
             </section>
 
             <footer class="home-footer">
-                <p>More projects, prototypes and experiments are over here.</p>
+                <p>All of what I worked on is on my github.</p>
                 <div>
                     <a href="https://github.com/Rikiwastaken" target="_blank" rel="noopener noreferrer">
                         GitHub <v-icon icon="mdi-arrow-up-right" size="16" />
